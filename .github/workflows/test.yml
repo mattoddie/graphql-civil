@@ -18,7 +18,7 @@ jobs:
       matrix:
         # The minimum version declared in go.mod, plus the latest release.
         go-version: ['1.26', stable]
-        os: [ubuntu-latest, macos-latest, windows-latest]
+        os: [ubuntu-latest, ubuntu-24.04-arm, windows-latest]
     runs-on: ${{ matrix.os }}
     name: Go ${{ matrix.go-version }} (${{ matrix.os }})
     timeout-minutes: 10
