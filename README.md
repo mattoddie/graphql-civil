@@ -4,6 +4,7 @@
 [![Go Reference](https://pkg.go.dev/badge/github.com/mattoddie/graphql-civil.svg)](https://pkg.go.dev/github.com/mattoddie/graphql-civil)
 [![Go Report Card](https://goreportcard.com/badge/github.com/mattoddie/graphql-civil)](https://goreportcard.com/report/github.com/mattoddie/graphql-civil)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/mattoddie/graphql-civil/badge)](https://scorecard.dev/viewer/?uri=github.com/mattoddie/graphql-civil)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/19000/badge)](https://www.bestpractices.dev/projects/19000)
 
 This package wraps the Google Cloud [civil](https://pkg.go.dev/cloud.google.com/go/civil)
 package, adding GraphQL marshal/unmarshal functions for [gqlgen](https://gqlgen.com/).
